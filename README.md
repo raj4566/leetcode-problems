@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0038-count-and-say](https://github.com/raj4566/leetcode-problems/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/raj4566/leetcode-problems/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/raj4566/leetcode-problems/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/raj4566/leetcode-problems/tree/main/0067-add-binary/) | Easy |
 | [0139-word-break](https://github.com/raj4566/leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0520-detect-capital](https://github.com/raj4566/leetcode-problems/tree/main/0520-detect-capital/) | Easy |
 ## Divide and Conquer
@@ -20,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/raj4566/leetcode-problems/tree/main/0067-add-binary/) | Easy |
 | [0190-reverse-bits](https://github.com/raj4566/leetcode-problems/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/raj4566/leetcode-problems/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/raj4566/leetcode-problems/tree/main/0268-missing-number/) | Easy |
@@ -55,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/raj4566/leetcode-problems/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/raj4566/leetcode-problems/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/raj4566/leetcode-problems/tree/main/0067-add-binary/) | Easy |
 | [0069-sqrtx](https://github.com/raj4566/leetcode-problems/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/raj4566/leetcode-problems/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/raj4566/leetcode-problems/tree/main/0202-happy-number/) | Easy |
@@ -186,4 +189,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/raj4566/leetcode-problems/tree/main/0219-contains-duplicate-ii/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0067-add-binary](https://github.com/raj4566/leetcode-problems/tree/main/0067-add-binary/) | Easy |
 <!---LeetCode Topics End-->
