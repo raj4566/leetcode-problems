@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0058-length-of-last-word](https://github.com/raj4566/leetcode-problems/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/raj4566/leetcode-problems/tree/main/0067-add-binary/) | Easy |
 | [0139-word-break](https://github.com/raj4566/leetcode-problems/tree/main/0139-word-break/) | Medium |
+| [0409-longest-palindrome](https://github.com/raj4566/leetcode-problems/tree/main/0409-longest-palindrome/) | Easy |
 | [0520-detect-capital](https://github.com/raj4566/leetcode-problems/tree/main/0520-detect-capital/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -125,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raj4566/leetcode-problems/tree/main/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/raj4566/leetcode-problems/tree/main/0045-jump-game-ii/) | Medium |
+| [0409-longest-palindrome](https://github.com/raj4566/leetcode-problems/tree/main/0409-longest-palindrome/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/raj4566/leetcode-problems/tree/main/0202-happy-number/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/raj4566/leetcode-problems/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/raj4566/leetcode-problems/tree/main/0268-missing-number/) | Easy |
+| [0409-longest-palindrome](https://github.com/raj4566/leetcode-problems/tree/main/0409-longest-palindrome/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
