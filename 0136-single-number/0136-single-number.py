@@ -3,6 +3,7 @@ class Solution:
         repeat = 0
         for n in nums:
             repeat = n^repeat
+            # this is an XOR property 
         return repeat
      
         
